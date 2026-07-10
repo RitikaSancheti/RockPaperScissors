@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="styles/10-rock-paper-scissors.css" />
+  </head>
+  <body>
+    <!-- Updated Algorithm with score:
+     When a player clicks a button:
+        1. The computer randomly selects an option
+        2. Compare the player's choice with the computer's choice
+        3. Update the Score
+        4. Display the result and score-->
+
+    <h1>Rock Paper Scissors</h1>
+
+    <button onclick="playGame('Rock')" class="move-button">
+      <img src="images/rock-emoji.png" class="move-icon" />
+    </button>
+
+    <button onclick="playGame('Paper')" class="move-button">
+      <img src="images/paper-emoji.png" class="move-icon" />
+    </button>
+
+    <button onclick="playGame('Scissors')" class="move-button">
+      <img src="images/scissors-emoji.png" class="move-icon" />
+    </button>
+
+    <p class="js-result result"></p>
+
+    <p class="js-moves"></p>
+
+    <p class="js-scores score"></p>
+
+    <button onclick="resetScore()" class="reset-score-button">
+      Reset Score
+    </button>
+
+    <script src="scripts/10-rock-paper-scissors.js"></script>
+  </body>
+</html>

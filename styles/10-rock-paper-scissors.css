@@ -1,0 +1,36 @@
+body {
+  background-color: black;
+  color: white;
+}
+
+.move-icon {
+  height: 100px;
+}
+
+.move-button {
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 90px;
+  padding: 20px;
+  margin: 15px;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+.score {
+  margin-top: 60px;
+  font-size: 18px;
+}
+
+.reset-score-button {
+  background-color: white;
+  border: none;
+  font-size: 16px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
