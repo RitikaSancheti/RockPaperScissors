@@ -136,3 +136,23 @@ function autoPlay() {
     isAutoPlaying = false;
   }
 }
+
+document.querySelector(".js-rock-button").addEventListener("click", () => {
+  playGame("Rock");
+});
+
+document.querySelector(".js-paper-button").addEventListener("click", () => {
+  playGame("Paper");
+});
+
+document.querySelector(".js-scissors-button").addEventListener("click", () => {
+  playGame("Scissors");
+});
+
+document.querySelector(".js-reset-button").addEventListener("click", () => {
+  resetScore();
+});
+
+document.querySelector(".js-autoplay-button").addEventListener("click", () => {
+  autoPlay();
+});
