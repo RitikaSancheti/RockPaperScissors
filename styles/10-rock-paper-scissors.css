@@ -27,7 +27,8 @@ body {
   font-size: 18px;
 }
 
-.reset-score-button {
+.reset-score-button,
+.auto-play-button {
   background-color: white;
   border: none;
   font-size: 16px;

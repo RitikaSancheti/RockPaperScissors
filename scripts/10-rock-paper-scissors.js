@@ -76,9 +76,9 @@ function playGame(playerMove) {
     if (computerChoice === "Rock") {
       result = "Tie.";
     } else if (computerChoice === "Paper") {
-      result = "You lose.";
+      result = "You Lose.";
     } else if (computerChoice === "Scissors") {
-      result = "You win.";
+      result = "You Win.";
     }
   }
 
@@ -118,4 +118,21 @@ function resetScore() {
 function updateScoreElement() {
   document.querySelector(".js-scores").innerHTML =
     `Wins: ${score.wins}, Losses: ${score.losses}, Ties: ${score.ties}`;
+}
+
+let isAutoPlaying = false;
+let intervalId;
+
+//Set interval returns an id which can be used to stop the interval.
+function autoPlay() {
+  if (!isAutoPlaying) {
+    intervalId = setInterval(function () {
+      const playerMove = pickComputerMove();
+      playGame(playerMove);
+    }, 1000);
+    isAutoPlaying = true;
+  } else {
+    clearInterval(intervalId);
+    isAutoPlaying = false;
+  }
 }
